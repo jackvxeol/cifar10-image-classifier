@@ -1,0 +1,13 @@
+2026-12-07 11:24:13 device: cpu (threads=4)
+2026-12-07 11:24:13 hyperparameters: epochs=4 batch_size=128 lr=0.001
+2026-12-07 11:41:43 dataset: train=50000 images, test=10000 images
+2026-12-07 11:41:44 model: SmallCNN, trainable parameters=815018
+2026-12-07 11:47:48 epoch 1/4: train loss=1.6458 train acc=0.3870 | test loss=1.3326 test acc=0.5178 | 364.0s
+2026-12-07 11:47:48   saved new best checkpoint -> ./checkpoints/best.pth (test acc=0.5178)
+2026-12-07 11:53:03 epoch 2/4: train loss=1.2490 train acc=0.5504 | test loss=1.0300 test acc=0.6291 | 315.5s
+2026-12-07 11:53:03   saved new best checkpoint -> ./checkpoints/best.pth (test acc=0.6291)
+2026-12-07 12:05:16 device: cpu (threads=4)
+2026-12-07 12:05:16 hyperparameters: epochs=4 batch_size=128 lr=0.001
+2026-12-07 12:05:19 dataset: train=50000 images, test=10000 images
+2026-12-07 12:05:19 model: SmallCNN, trainable parameters=815018
+2026-12-07 12:05:20 resumed from ./checkpoints/best.pth (after epoch 2, best test acc=0.6291); continuing epochs 3-4
