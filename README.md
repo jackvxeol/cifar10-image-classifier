@@ -70,3 +70,12 @@ python predict.py path/to/image.png
 
 CPU-only; no GPU required. Each epoch takes a few minutes on a
 4-core CPU.
+
+
+## Tech stack
+
+Python · PyTorch · torchvision · Pillow · NumPy
+
+## License
+
+MIT — see [LICENSE](LICENSE).
